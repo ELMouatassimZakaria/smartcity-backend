@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+pydantic-settings
+passlib[bcrypt]
+pyjwt
+python-multipart
+ultralytics
+opencv-python
